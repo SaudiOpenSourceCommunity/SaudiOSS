@@ -3709,5 +3709,34 @@
       }
     }
   ]
+},
+{
+  "name": "عبدالرحيم راشد الحربي",
+  "githubURL": "https://github.com/abdra7",
+  "projects": [
+    {
+      "name": "Lycosa",
+      "URL": "https://github.com/abdra7/Lycosa",
+      "description": "منصة مفتوحة المصدر لتشغيل وإدارة وكلاء الذكاء الاصطناعي (AI Agents) عبر عدة أجهزة داخل الشبكة المحلية أو الخدمات السحابية. تدعم ربط عدة مزوّدين ونماذج ذكاء اصطناعي محلية وسحابية، مع RAG لإدارة واسترجاع المعرفة، واكتشاف الأجهزة تلقائيًا داخل الشبكة (LAN Discovery)، وإدارة الوكلاء والأجهزة من واجهة مركزية.",
+      "details": {
+        "language": "Python",
+        "frameworks": ["Tauri", "FastAPI"],
+        "topics": [
+          "AI",
+          "AI Agents",
+          "Multi-Agent Systems",
+          "LLM",
+          "RAG",
+          "Tauri",
+          "FastAPI",
+          "PostgreSQL",
+          "Qdrant",
+          "Docker",
+          "LAN Discovery",
+          "Distributed Systems"
+        ]
+      }
+    }
+  ]
 }
 ]
