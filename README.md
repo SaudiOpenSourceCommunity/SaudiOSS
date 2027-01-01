@@ -1,7 +1,7 @@
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/SaudiOpenSourceCommunity/SaudiOSS/master/homepage/public/logo.png?sanitize=true"
-        height="130">
+        height="130" />
 </p>
 <p align="center">
     <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS/graphs/contributors" alt="Contributors">
